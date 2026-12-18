@@ -10,13 +10,25 @@
 - 新しい技術を学んで、仕組みにして改善し続けること
 
 ### 🛠 Tech Stack
-**実務で使用**
-HTML / CSS / JavaScript / TypeScript / Next.js / Python / FastAPI / PostgreSQL / Docker / Google Cloud
 
-**学習中**
-AWS / Ruby
+### 🖥️ Frontend
+[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)](https://skillicons.dev)
 
-[![skills](https://skillicons.dev/icons?i=ts,js,python,nextjs,react,fastapi,postgres,docker,gcp)](https://skillicons.dev)
+### 🔧 Backend
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,python,fastapi)](https://skillicons.dev)
+
+### 🗄️ Database
+[![Database](https://skillicons.dev/icons?i=sqlite,postgres)](https://skillicons.dev)
+
+### ☁️ Infra / DevOps
+[![Infra](https://skillicons.dev/icons?i=docker,gcp,aws,linux)](https://skillicons.dev)
+
+### 🛠️ Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,notion)](https://skillicons.dev)
+
+## 🌱 GitHub Activity
+### 📊 Most Used Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ruioomura&layout=compact&theme=tokyonight)
 
 ### 📂 Projects
 - **[my-memo-app](https://github.com/ruioomura/my-memo-app)**：AIにコードを書かせず、要件定義からAPI設計まで自分で行っているメモアプリ（TypeScript / Express 5 / SQLite（better-sqlite3）/ tsx）
